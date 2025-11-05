@@ -1,0 +1,31 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>{{ modoCadastro ? 'Cadastro' : 'Login' }}</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <ion-item *ngIf="modoCadastro">
+    <ion-input [(ngModel)]="nome" placeholder="Nome"></ion-input>
+  </ion-item>
+
+  <ion-item>
+    <ion-input [(ngModel)]="email" placeholder="Email" type="email"></ion-input>
+  </ion-item>
+
+  <ion-item>
+    <ion-input [(ngModel)]="senha" type="password" placeholder="Senha"></ion-input>
+  </ion-item>
+
+  <ion-button expand="full" (click)="modoCadastro ? cadastrar() : loginEmail()">
+    {{ modoCadastro ? 'Cadastrar' : 'Login' }}
+  </ion-button>
+
+  <ion-button expand="full" color="secondary" (click)="loginGoogle()">
+    Entrar com Google
+  </ion-button>
+
+  <ion-button expand="full" fill="clear" (click)="modoCadastro = !modoCadastro">
+    {{ modoCadastro ? 'Já tem conta? Login' : 'Criar nova conta' }}
+  </ion-button>
+</ion-content>

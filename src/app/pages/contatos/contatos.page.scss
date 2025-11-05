@@ -1,0 +1,43 @@
+ion-toolbar {
+  --background: #3b82f6;
+  --color: #fff;
+}
+
+ion-content {
+  background-color: #f8fafc;
+  padding: 16px;
+}
+
+ion-button {
+  margin-bottom: 16px;
+  --border-radius: 10px;
+  font-weight: 500;
+}
+
+ion-card {
+  margin-bottom: 12px;
+  --background: #ffffff;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+  border-radius: 12px;
+  transition: transform 0.2s ease;
+}
+
+ion-card:hover {
+  transform: scale(1.02);
+}
+
+ion-card-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+ion-card-content {
+  color: #475569;
+  font-size: 15px;
+}
+.concluida {
+  text-decoration: line-through;
+  color: #94a3b8;
+}
+

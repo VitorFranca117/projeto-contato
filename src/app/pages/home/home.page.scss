@@ -1,0 +1,29 @@
+ion-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  height: 100%;
+  background: linear-gradient(180deg, #f0f4ff 0%, #ffffff 100%);
+}
+
+ion-toolbar {
+  --background: #3b82f6;
+  --color: #fff;
+}
+
+ion-title {
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+ion-button {
+  margin-top: 20px;
+  --background: #3b82f6;
+  --background-activated: #2563eb;
+  --background-hover: #2563eb;
+  --border-radius: 10px;
+  font-size: 16px;
+  font-weight: 500;
+}

@@ -1,0 +1,32 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Contatos</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <ion-item>
+    <ion-input
+      [(ngModel)]="novoContato"
+      placeholder="Digite um Contato"
+    ></ion-input>
+    <ion-button (click)="adicionarContato()" slot="end">
+      Adicionar
+    </ion-button>
+  </ion-item>
+
+  <ion-list>
+    <ion-item *ngFor="let contato of contatos$ | async">
+      <ion-label [ngClass]="{'concluida': contato.concluida}">
+        {{ contato.nome }}
+      </ion-label>
+      <ion-button color="danger" fill="clear" (click)="removerContato(contato.id)">
+        Remover
+      </ion-button>
+    </ion-item>
+  </ion-list>
+
+  <ion-button expand="full" color="medium" (click)="voltarHome()">
+    Voltar para Home
+  </ion-button>
+</ion-content>
